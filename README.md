@@ -14,7 +14,7 @@
 
 ## About Me
 
-I'm a Computer Engineering graduate from Istanbul Technical University with hands-on experience building full-stack web applications. I enjoy working across the stack — from designing REST APIs in C# and Python to wiring up Angular and React frontends.
+I'm a Computer Engineering graduate from Istanbul Technical University with hands-on experience building full-stack web applications. I enjoy working across the stack, from designing REST APIs in C# and Python to wiring up Angular and React frontends.
 
 - Previously @ **Divit Technologies**, **RoofStacks**, **Hitit**
 - BSc in Computer Engineering — **ITU**, 2026
@@ -29,8 +29,3 @@ I'm a Computer Engineering graduate from Istanbul Technical University with hand
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
----
-<p align="center">
-  <i>"First, solve the problem. Then, write the code."</i>
-</p>
